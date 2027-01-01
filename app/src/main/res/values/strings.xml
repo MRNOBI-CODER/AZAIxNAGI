@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AZAI</string>
+    <string name="accessibility_service_label">AZAI Phone Operator</string>
+    <string name="accessibility_service_description">AZAI ko aapke bolne pe screen padhne, apps chalane, tap/type/scroll karne aur Reels Focus Guard chalane ki permission deta hai.</string>
+    <string name="notification_service_label">AZAI Notification Whisperer</string>
+</resources>
